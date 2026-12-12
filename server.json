@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.TTP-FINAL/prop-firm-research-mcp",
+  "title": "The Trusted Prop",
+  "description": "Compare prop firm rules, check dated trader reports and calculate consistency and drawdown.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thetrustedprop.com/ai",
+  "icons": [
+    {
+      "src": "https://thetrustedprop.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thetrustedprop.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/TTP-FINAL/prop-firm-research-mcp",
+    "source": "github"
+  }
+}
