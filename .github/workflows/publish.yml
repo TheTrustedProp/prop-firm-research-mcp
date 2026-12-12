@@ -8,7 +8,7 @@ permissions:
   id-token: write
 jobs:
   publish:
-    if: github.repository == 'TTP-FINAL/prop-firm-research-mcp'
+    if: github.repository == 'TheTrustedProp/prop-firm-research-mcp'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -17,7 +17,7 @@ jobs:
           persist-credentials: false
       - name: Check version and remote endpoint
         run: |
-          jq -e '.name == "io.github.TTP-FINAL/prop-firm-research-mcp" and .remotes == [{"type":"streamable-http","url":"https://thetrustedprop.com/mcp"}]' server.json
+          jq -e '.name == "io.github.TheTrustedProp/prop-firm-research-mcp" and .remotes == [{"type":"streamable-http","url":"https://thetrustedprop.com/mcp"}]' server.json
           if [[ "$GITHUB_REF_TYPE" == tag ]]; then
             test "$GITHUB_REF_NAME" = "v$(jq -r .version server.json)"
           fi
