@@ -1,4 +1,6 @@
 # The Trusted Prop · Prop firm research MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thetrustedprop-prop-firm-research-mcp-2982eb7e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thetrustedprop-prop-firm-research-mcp-2982eb7e)
+
 
 Compare prop trading challenges, follow changes in payout rules and calculate best-day consistency, drawdown and profit splits. The Trusted Prop maintains this public, read-only connector. This repository contains its connection details, tool schemas and examples. The service runs at The Trusted Prop.
 
